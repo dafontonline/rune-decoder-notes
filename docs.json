@@ -8,6 +8,11 @@
     "dark": "#2a4a20"
   },
   "navigation": {
-    "Guide": ["index", "minecraft-enchanting-alphabet"]
+    "groups": [
+      {
+        "group": "Guide",
+        "pages": ["index", "minecraft-enchanting-alphabet"]
+      }
+    ]
   }
 }
