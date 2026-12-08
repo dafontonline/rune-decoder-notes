@@ -1,0 +1,13 @@
+{
+  "$schema": "https://mintlify.com/schema.json",
+  "name": "Rune Decoder Notes",
+  "theme": "mint",
+  "colors": {
+    "primary": "#3d6b2f",
+    "light": "#e6f2df",
+    "dark": "#2a4a20"
+  },
+  "navigation": {
+    "Guide": ["index", "minecraft-enchanting-alphabet"]
+  }
+}
